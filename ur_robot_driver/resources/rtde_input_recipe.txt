@@ -1,5 +1,3 @@
-speed_slider_mask
-speed_slider_fraction
 standard_digital_output_mask
 standard_digital_output
 configurable_digital_output_mask
