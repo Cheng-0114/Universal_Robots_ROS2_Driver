@@ -23,6 +23,7 @@ setup(
         'console_scripts': [
             f'gello_ur_bridge = {package_name}.gello_ur_bridge:main',
             f'joint_state_reorder = {package_name}.joint_state_reorder:main',
+            f'robotiq_gripper_bridge = {package_name}.robotiq_gripper_bridge:main',
         ],
     },
 )
